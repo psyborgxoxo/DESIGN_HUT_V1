@@ -292,9 +292,9 @@ export default function Projects() {
       <div className="min-h-screen bg-[#f5f5f5] font-sans" ref={containerRef}>
         {/* Hero Section */}
         <header className="max-w-3xl mx-auto text-center mb-12 md:mb-20">
-          <div className="inline-flex items-center px-4 py-2 bg-emerald-200 rounded-full mb-6">
-            <Award className="h-4 w-4 text-emerald-950 mr-2" />
-            <span className="text-sm font-medium text-emerald-700">Award-Winning Projects</span>
+          <div className="inline-flex items-center px-4 py-2 bg-[#f5f5f5] rounded-full mb-6">
+            {/* <Award className="h-4 w-4 text-emerald-950 mr-2" />
+            <span className="text-sm font-medium text-emerald-700">Award-Winning Projects</span> */}
           </div>
           <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-emerald-950 font-medium tracking-tight">
             Our Featured Projects
